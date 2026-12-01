@@ -378,6 +378,10 @@ Resources:
           - CountedRequests
         - Namespace: Connect/Custom
         - Namespace: AWS/Connect
+        - Namespace: VpnGatewayPair
+          MetricNames:
+          - TunnelUp
+          - LastReportTimestampSeconds
       - Ref: AWS::NoValue
 Parameters:
   OpsWatchUrl:
